@@ -3,7 +3,7 @@
 ## Concept 1
 
 Working out a couple of the needed functions in sketch form.     
-**Fact of the week**: Did you know that GitHub does not support the EXIF-orientation tag so all my images are all wrong and I need to fix that.
+**Fact of the week**: Did you know that GitHub does not support the EXIF-orientation tag so all my images are all rotated the wrong way (and I need to fix that).
 
 <details>
 <summary> First attempt at working out a few of the functions </summary>
@@ -48,8 +48,25 @@ All the nodenames will be shown as well as the name of the relationships between
 
 <kbd>![Triple editor](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/triple1.jpg "Triple editor")</kbd>
 
+Basic overview for an editor. With a searchbar that can search through anything matching the query wether it's in subject, predicates or objects. Alphabetizing and sorting A-Z from subject will lead to a proper structure and display of the information.
+**1** Table header - showing the triples in three columns for the subject, predicates and the object.  
+**2** Actual data - subject, the predicates (probably formatted in camelCase) and object.  
+**3**When hovering over gives the option to edit (probably a small pencil or a different design pattern) when clicked will give an inputfield to edit the information.  Also able to delete an entire row from here.  
+Deleting the entire row will probably need a pop-up to confirm so it doesn't get pressed accidentally. 
+Editing the object/subject will probably update other object/subjects as well if intergration is set-up that way.  
+**4** Creating a new row of triples.
+
 <kbd>![Advanced editor](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/triple2.jpg "Advanced editor")</kbd>
 
+**1** More advanced style editor by adding objects and the related subjects in a more oldschool tree view.  When clicked will change the triple editor in the main-view to filter out just that single object and its triples.
+**2** Relationship and predicates are not important, will give an hierarchical overview of the subjects of the selected object.  
+**3** Will still be the triples editor shown earlier.  
+
 <kbd>![Triple tree](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/tree1.jpg "Triple tree")</kbd>
+
+More detailed view of the hierarchical tree.  
+Subjects on one hand, objects visible under it. 
+Able to expand or minimize the subject to show other objects.  
+These objects are subjects themselves for other triples (probably) and will then be able to show different objects under them. 
 
 </details>

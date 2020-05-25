@@ -58,15 +58,15 @@ Editing the object/subject will probably update other object/subjects as well if
 
 <kbd>![Advanced editor](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/triple2.jpg "Advanced editor")</kbd>
 
-**1** More advanced style editor by adding objects and the related subjects in a more oldschool tree view.  When clicked will change the triple editor in the main-view to filter out just that single object and its triples.
-**2** Relationship and predicates are not important, will give an hierarchical overview of the subjects of the selected object.  
-**3** Will still be the triples editor shown earlier.  
+**1** More advanced style editor by adding objects and the related subjects in a more oldschool tree view.  When clicked will change the triple editor in the main-view to filter out just that single object and its triples.    
+**2** Predicates might just be able to be implicit here, will give an hierarchical overview of the objects of the selected subject.    
+**3** Will still be the triples editor shown earlier.    
 
 <kbd>![Triple tree](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/tree1.jpg "Triple tree")</kbd>
 
-More detailed view of the hierarchical tree.  
-Subjects on one hand, objects visible under it. 
-Able to expand or minimize the subject to show other objects.  
-These objects are subjects themselves for other triples (probably) and will then be able to show different objects under them. 
+More detailed view of the hierarchical tree.    
+Subjects on one hand, objects visible under it.   
+Able to expand or minimize the subject to show other objects.   
+These objects are subjects themselves for other triples (probably) and will then be able to show different objects under them.   
 
 </details>

@@ -14,9 +14,21 @@ The user will also have the option to create parts and edit this vocabulary.
 
 ## Requirements
 
+### Wallscope
 - Product is a website functioning as a front-end to Strvct
+  - Users must be able to create their own Structured Vocabulary
+  - Users must be able to upload data to create a Structured Vocabulary
+  - Users must be able to edit and delete data for/from this Structured Vocabulary
+
+### User
+- User wants to have 1 primary action per screen (not a superuser)
+- User wants to be able to create triples
+- User wants to be able to edit and delete existing triples
+- User wants to have a visual overview of entered data 
+
+### Minor
 - Website is viewable on different devices and browsers
-- Website uses real data
+- Website is using real and live data
 - Website is created for the clients of Wallscope (specific audience)
 
 ### Planning

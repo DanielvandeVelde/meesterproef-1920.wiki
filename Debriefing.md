@@ -16,7 +16,7 @@ The user will also have the option to create parts and edit this vocabulary.
 
 ### Wallscope
 - Product is a website functioning as a front-end to Strvct
-  - Users must be able to create their own Structured Vocabulary
+  - Users must be able to create their own Structured Vocabulary from scratch
   - Users must be able to upload data to create a Structured Vocabulary
   - Users must be able to edit and delete data for/from this Structured Vocabulary
 

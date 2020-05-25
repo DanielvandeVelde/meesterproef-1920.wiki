@@ -2,7 +2,7 @@
 
 ## Concept 1
 
-Working out a couple of the needed functions in sketch form.
+Working out a couple of the needed functions in sketch form.     
 **Fact of the week**: Did you know that GitHub does not support the EXIF-orientation tag so all my images are all wrong and I need to fix that.
 
 <details>

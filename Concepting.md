@@ -3,7 +3,7 @@
 ## Concept 1
 
 Working out a couple of the needed functions in sketch form.     
-**Fact of the week**: Did you know that GitHub does not support the EXIF-orientation tag so all my images are all rotated the wrong way (and I need to fix that).
+**Fact of the week**: Did you know that Firefox/GitHub does not support the EXIF-orientation tag so all my images are all rotated the wrong way on Firefox (and I need to fix that).
 
 <details>
 <summary> First attempt at working out a few of the functions </summary>

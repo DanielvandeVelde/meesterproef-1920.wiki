@@ -73,11 +73,13 @@ These objects are subjects themselves for other triples (probably) and will then
 
 ## Week #2
 
-<details>
-<summary> The week of prototypes! </summary>
 
 Working hard on creating different prototypes.  
 I used several of my sketches that had basic functionalities to expand upon those and prototype different screens with varying degrees of style, ui and functionality.
+Also my first tries at visualising actual .ttl data.
+
+<details>
+<summary> The week of prototypes! </summary>
 
 ### TTL to JSON
 

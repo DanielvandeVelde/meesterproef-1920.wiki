@@ -1,6 +1,6 @@
-# Concepts
+# Concepts and prototypes
 
-## Concept 1
+## Week 1
 
 Working out a couple of the needed functions in sketch form.     
 **Fact of the week**: Did you know that Firefox/GitHub does not support the EXIF-orientation tag so all my images are all rotated the wrong way on Firefox (and I need to fix that).
@@ -68,5 +68,33 @@ More detailed view of the hierarchical tree.
 Subjects on one hand, objects visible under it.   
 Able to expand or minimize the subject to show other objects.   
 These objects are subjects themselves for other triples (probably) and will then be able to show different objects under them.   
+
+</details>
+
+## Week #2
+
+<details>
+<summary> The week of prototypes! </summary>
+
+Working hard on creating different prototypes.  
+I used several of my sketches that had basic functionalities to expand upon those and prototype different screens with varying degrees of style, ui and functionality.
+
+### TTL to JSON
+
+Of course I also had to make a start with the data.  
+Wallscope gave us three different examples to use and I tried my best to create a nice visualisation with these.  
+I found [a parser](https://github.com/frogcat/ttl2jsonld) that works client-side as well as on node to parse .TTL files to JSON-LD. So I've been using that to relieve myself from some annoyance.  
+
+Here's the to-do:
+
+- [x] Grabbing the .ttl file with fetch
+- [x] Putting it through the [ttl2jsonld](https://github.com/frogcat/ttl2jsonld) parsing to get a somewhat decent JSON-LD file
+- [x] Getting the data out of it that I most likely need
+- [x] Stripping broader of the link and naming it like the ID of the parent node
+- [x] Put it in a format to create graphs
+- [x] Check which concepts have parents to create links between them
+- [x] Big dataset has several items as arrays, not strings. Grab the best one or all of them for parent-child links.
+- [x] Grab only the English items out of certain arrays.
+- [ ] Work with every dataset ever, maybe let a user select which labels are important? (if thats even needed)
 
 </details>

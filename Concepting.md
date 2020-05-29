@@ -96,5 +96,6 @@ Here's the to-do:
 - [x] Big dataset has several items as arrays, not strings. Grab the best one or all of them for parent-child links.
 - [x] Grab only the English items out of certain arrays.
 - [ ] Work with every dataset ever, maybe let a user select which labels are important? (if thats even needed)
+- [ ] Because of my use of BBox() the redrawing of the svg crashes it on Firefox... yeah..
 
 </details>

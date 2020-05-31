@@ -71,8 +71,7 @@ These objects are subjects themselves for other triples (probably) and will then
 
 </details>
 
-## Week #2
-
+## Week 2
 
 Working hard on creating different prototypes.  
 I used several of my sketches that had basic functionalities to expand upon those and prototype different screens with varying degrees of style, ui and functionality.
@@ -81,13 +80,66 @@ Also my first tries at visualising actual .ttl data.
 <details>
 <summary> The week of prototypes! </summary>
 
+### Start
+
+<kbd>![Start prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/start.png "Start prototype")</kbd>
+
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/start.html)
+First attempt at picking a bit of look/feel and colors.  
+Figuring out a logo, UI, colors and making something that looks corporate, interesting and like a proper start screen.  
+Maybe a bit boring, that's why I spiced things up for the Upload screen.
+
+### Upload 
+
+<kbd>![Upload prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/upload.png "Upload prototype")</kbd>
+
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/upload.html)
+Making something that looks a bit interesting for the upload screen.  
+Again working with a bit of a darker color for the background and a edged look for the window.  
+Big drop zone for any files or a button with the browser-setting language for the upload.  
+
+### Triples + Visualisation
+
+<kbd>![Triples+Vis prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/vis1.png "Triples+Vis prototype")</kbd>
+
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/visualisation1.html#content)
+Attempt at making a screen that shows the visualisation and a way to edit triples.  
+Triples on the left can be edited and a title can be given to the structured vocabulary.
+Currently just for look and feel to get feedback and I think it's a little too much functionality in one screen.  
+Especially with the tab for the 'design' of the visualisation, that's a good idea but weird to have hidden when so much is already being shown.  
+
+### Visualisation + visual editor
+
+<kbd>![Visualisation editor prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/vis2.png "Visualisation editor prototype")</kbd>
+
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/visualisation2.html)
+Probably one of the coolest so far.  
+A way to create different SVG circles with text and draw an arrow around.  
+Pretty basic stuff but it will probably really work for small scale structured vocabularies.  
+It's also an interesting way to go about creating one.  
+Definitely one of my favorites so far.
+
+### Triples
+
+<kbd>![Triples editor prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/triples.png "Triples editor prototype")</kbd>
+
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/triples.html)
+I think this is another pretty good concept since it has a bunch of functionalities that I think are well thought out.  
+There's a way to see, edit and add different triples.  
+There's a way to order those triples (A-Z or Z-A) as well as search over the whole or in specific objects, predicates or subjects.  
+This doesn't have a back-end yet, but as a proof of concept might be one of the ones I will eventually go with since it seems the easiest to work with to me.  
+
 ### TTL to JSON
 
-Of course I also had to make a start with the data.  
+<kbd>![TTL to JSON prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/ttltojson.png "TTL to JSON prototype")</kbd>
+
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/ttltojson.html)
+Of course I also had to make a start with the data and not just design a bunch of cool stuff. 
+This is just a single way of visualising, prototyping visualisations and such will be what I do in the next week, this is mostly parsing the data and making sure I can make something meaningful.  
 Wallscope gave us three different examples to use and I tried my best to create a nice visualisation with these.  
 I found [a parser](https://github.com/frogcat/ttl2jsonld) that works client-side as well as on node to parse .TTL files to JSON-LD. So I've been using that to relieve myself from some annoyance.  
 
-Here's the to-do:
+Here's the to-do for this stage of prototyping:
 
 - [x] Grabbing the .ttl file with fetch
 - [x] Putting it through the [ttl2jsonld](https://github.com/frogcat/ttl2jsonld) parsing to get a somewhat decent JSON-LD file
@@ -97,7 +149,15 @@ Here's the to-do:
 - [x] Check which concepts have parents to create links between them
 - [x] Big dataset has several items as arrays, not strings. Grab the best one or all of them for parent-child links.
 - [x] Grab only the English items out of certain arrays.
-- [ ] Work with every dataset ever, maybe let a user select which labels are important? (if thats even needed)
+- [ ] Remove hard coding so it works with every dataset ever, maybe let a user select which labels are important? (if thats even needed)
 - [x] Fixed declaration of .BBox() so it doesnt crash on Firefox
+
+Fun picture of me trying to parse a large dataset which completely failed:
+
+<kbd>![failed large data prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/large%20data.png "failed  large data prototype")</kbd>
+
+And the proper view once it did work: 
+
+<kbd>![large dataset prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/large%20dataset.png "large dataset prototype")</kbd>
 
 </details>

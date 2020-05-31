@@ -93,7 +93,7 @@ Maybe a bit boring, that's why I spiced things up for the Upload screen.
 
 <kbd>![Upload prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/upload.png "Upload prototype")</kbd>
 
-[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/upload.html)
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/upload.html)   
 Making something that looks a bit interesting for the upload screen.  
 Again working with a bit of a darker color for the background and a edged look for the window.  
 Big drop zone for any files or a button with the browser-setting language for the upload.  
@@ -102,7 +102,7 @@ Big drop zone for any files or a button with the browser-setting language for th
 
 <kbd>![Triples+Vis prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/vis1.png "Triples+Vis prototype")</kbd>
 
-[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/visualisation1.html#content)
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/visualisation1.html#content)   
 Attempt at making a screen that shows the visualisation and a way to edit triples.  
 Triples on the left can be edited and a title can be given to the structured vocabulary.
 Currently just for look and feel to get feedback and I think it's a little too much functionality in one screen.  
@@ -112,7 +112,7 @@ Especially with the tab for the 'design' of the visualisation, that's a good ide
 
 <kbd>![Visualisation editor prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/vis2.png "Visualisation editor prototype")</kbd>
 
-[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/visualisation2.html)
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/visualisation2.html)   
 Probably one of the coolest so far.  
 A way to create different SVG circles with text and draw an arrow around.  
 Pretty basic stuff but it will probably really work for small scale structured vocabularies.  
@@ -123,7 +123,7 @@ Definitely one of my favorites so far.
 
 <kbd>![Triples editor prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/triples.png "Triples editor prototype")</kbd>
 
-[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/triples.html)
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/triples.html)   
 I think this is another pretty good concept since it has a bunch of functionalities that I think are well thought out.  
 There's a way to see, edit and add different triples.  
 There's a way to order those triples (A-Z or Z-A) as well as search over the whole or in specific objects, predicates or subjects.  
@@ -133,7 +133,7 @@ This doesn't have a back-end yet, but as a proof of concept might be one of the 
 
 <kbd>![TTL to JSON prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/ttltojson.png "TTL to JSON prototype")</kbd>
 
-[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/ttltojson.html)
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/ttltojson.html)   
 Of course I also had to make a start with the data and not just design a bunch of cool stuff. 
 This is just a single way of visualising, prototyping visualisations and such will be what I do in the next week, this is mostly parsing the data and making sure I can make something meaningful.  
 Wallscope gave us three different examples to use and I tried my best to create a nice visualisation with these.  

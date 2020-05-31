@@ -84,7 +84,7 @@ Also my first tries at visualising actual .ttl data.
 
 <kbd>![Start prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/start.png "Start prototype")</kbd>
 
-[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/start.html)
+[Demo for this screen can be found here](https://danielvandevelde.github.io/meesterproef-1920/demos/start.html)   
 First attempt at picking a bit of look/feel and colors.  
 Figuring out a logo, UI, colors and making something that looks corporate, interesting and like a proper start screen.  
 Maybe a bit boring, that's why I spiced things up for the Upload screen.

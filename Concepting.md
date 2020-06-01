@@ -151,6 +151,7 @@ Here's the to-do for this stage of prototyping:
 - [x] Grab only the English items out of certain arrays.
 - [ ] Remove hard coding so it works with every dataset ever, maybe let a user select which labels are important? (if thats even needed)
 - [x] Fixed declaration of .BBox() so it doesnt crash on Firefox
+- [x] Use the given notes in the .ttl as extra info when hovering a node(only available in small dataset)
 
 Fun picture of me trying to parse a large dataset which completely failed:
 

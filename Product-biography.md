@@ -1,4 +1,4 @@
-# Concepts and prototypes
+# Product biography
 
 ## Week 1
 

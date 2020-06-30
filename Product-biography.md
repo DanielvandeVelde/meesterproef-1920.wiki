@@ -12,7 +12,7 @@ I talked with Vasilis about how to design without a specific user since this pro
 He told me that even though the user isn't well defined, it's still a person that you can design for.    
 So I kept having the person in mind instead of the 'office worker'  or 'business' while designing the functions.  
 
-Also set up a [Debriefing](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Debriefing) and did some [research](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Research).
+Also set up a [Debriefing](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Debriefing) and did some [research](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/research).
 
 <details>
 <summary> First attempt at working out a few of the functions </summary>
@@ -222,17 +222,16 @@ The week of multiple visualisations.
 
 <details>
 <summary>
-Pretty pictures and small features
+Visualisations and small features
 </summary>
 
+Worked on expanding the sunburst this week and creating it so it would work with the data from the treeview as well as normally.    
+I created a packed circle as well, which was probably one of the easier ones to create since the data can stay hierarchical just like the sunburst.         
+Next to that I created a force graph which was the most annoying since it involved a lot of data manipulation.   
 
-### Tree view
-
-### Sunburst
-
-### Packed circle
-
-### Force graph
+I also created a switch that would change the visualisation into the desired one.  
+To do this I added a data-attribute to the element with the visualisation class.  
+When one of the radio-buttons gets checked by clicking on the labels the data-attribute will be used to change the visualisation into the desired one.  
 
 #### Small features (read: bugs)
 

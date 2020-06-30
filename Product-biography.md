@@ -2,6 +2,11 @@
 
 <kbd>![End result](https://i.imgur.com/UpQK1Qu.png "End result")</kbd>
 
+Let's start with the end result.  
+This is my product biography with some things I did.  
+I did a lot more I guess, but I'm really not the writing type.  
+There's a more [group focused product biography here](https://github.com/robert-hoekstra/meesterproef-1920/wiki/Product-Biography) and I have a [self reflection in Dutch over here](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Reflectie)
+
 ## Week 1
 
 Working out a couple of the needed functions by sketching them.  
@@ -12,7 +17,7 @@ I talked with Vasilis about how to design without a specific user since this pro
 He told me that even though the user isn't well defined, it's still a person that you can design for.    
 So I kept having the person in mind instead of the 'office worker'  or 'business' while designing the functions.  
 
-Also set up a [Debriefing](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Debriefing) and did some [research](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/research).
+Also set up a [debriefing](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Debriefing) and did some [research](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/research).
 
 <details>
 <summary> First attempt at working out a few of the functions </summary>

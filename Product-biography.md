@@ -221,6 +221,7 @@ The week of multiple visualisations.
 Pretty pictures and small features
 </summary>
 
+
 ### Tree view
 
 ### Sunburst
@@ -251,6 +252,7 @@ Week 5 was a week in which I felt like the main features were done and I could f
 <summary>
 Small, but important!
 </summary>
+
 
 After some discussion within the team we decided we needed to have a proper design instead of the ugly looking one I made while just testing and developing.  
 Us being the code focussed developers we are we of course left this until the very end.  

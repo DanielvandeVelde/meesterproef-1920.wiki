@@ -1,6 +1,7 @@
 ## Possible grading rubric
 
 Since I've been working a lot on starting up the project itself, manipulating data and zooming on on that data by giving a detailed view I thought the rubric from WAFS would be one of the ways I could be graded for this case.  
+Of course there are many other ways I/we could be graded and there's a lot of other things that are great in the application that don't really fit in any of the rubrics.
 
 ### Web App From Scratch
 

@@ -12,6 +12,8 @@ I talked with Vasilis about how to design without a specific user since this pro
 He told me that even though the user isn't well defined, it's still a person that you can design for.    
 So I kept having the person in mind instead of the 'office worker'  or 'business' while designing the functions.  
 
+Also set up a [Debriefing](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Debriefing) and did some [research](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Research).
+
 <details>
 <summary> First attempt at working out a few of the functions </summary>
 

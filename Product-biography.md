@@ -258,10 +258,15 @@ Small, but important!
 
 
 After some discussion within the team we decided we needed to have a proper design instead of the ugly looking one I made while just testing and developing.  
-Us being the code focussed developers we are we of course left this until the very end.  
+Us being the code focussed developers we are, we of course left this until the very end.  
 I moved some stuff around and went for a more Material design looking approach.  
 The buttons are nicely rounded and feel good when clicked.   
 I'm not ashamed I actually read back my notes from Sanne's presentation about (micro-)interactions from the pre-corona days when you met up and saw people in real life.  
+
+Something that I thought was really easy ended up taking almost a day.  
+The hover-states in the tree-view were supposed to be an easy thing to make, just a background-color and that's it!  
+It turns out that because it were `<text>` items it wasn't that easy at all.  
+So instead I had to draw a rectangle behind the text that would move wherever text was hovered as well as when it was clicked one would plant itself there and stay there.   
 
 I also designed a small modified & add functionality to add and edit items from the dataset.  
 This was a small functionality that we saved for last since Wallscope said they didn't find it that important and would rather see how we would tackle the big visualisations.   

@@ -16,5 +16,5 @@ Since I've been working a lot on starting up the project itself, manipulating da
       Of course the rendering to HTML is important, D3 and maybe even Pug will be learned and used.
 - [x] **Routing & states**    
       Routing can be very basic, states can be very tricky. It's important for the user feedback and perhaps the routes can play a role in the story of the application.
-- [x ] **Interface gives the user feedback**     
+- [x] **Interface gives the user feedback**     
       User feedback is very important. But more than just :hovers, this ties in with states as well.

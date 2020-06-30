@@ -1,5 +1,7 @@
 # Product biography
 
+<kbd>![End result](https://i.imgur.com/UpQK1Qu.png "End result")</kbd>
+
 ## Week 1
 
 Working out a couple of the needed functions by sketching them.  

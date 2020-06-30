@@ -2,8 +2,13 @@
 
 ## Week 1
 
-Working out a couple of the needed functions in sketch form.     
-**Fact of the week**: Did you know that Firefox/GitHub does not support the EXIF-orientation tag so all my images are all rotated the wrong way on Firefox (and I need to fix that).
+Working out a couple of the needed functions by sketching them.  
+It's easier to work from a visual standpoint especially when working in a group.  
+If aspects of my drawing(s) are bad, we can find out why and create something good! :-) 
+
+I talked with Vasilis about how to design without a specific user since this project is kind of a b2b solution.   
+He told me that even though the user isn't well defined, it's still a person that you can design for.    
+So I kept having the person in mind instead of the 'office worker'  or 'business' while designing the functions.  
 
 <details>
 <summary> First attempt at working out a few of the functions </summary>
@@ -73,9 +78,18 @@ These objects are subjects themselves for other triples (probably) and will then
 
 ## Week 2
 
-Working hard on creating different prototypes.  
-I used several of my sketches that had basic functionalities to expand upon those and prototype different screens with varying degrees of style, ui and functionality.
-Also my first tries at visualising actual .ttl data.
+Working hard on creating different prototypes.     
+I used several of my sketches that had basic functionalities to expand upon those and prototype different screens with varying degrees of style, ui and functionality.   
+Also my first tries at visualising actual .ttl data.   
+
+I talked with Joost about how to efficiently store data to use in multiple functions since the dataset we use are so large.   
+Joost came up with a solution to use GraphQL and query our own API for more specific results.   
+I might implement that but for now I will focus on creating the prototypes and solving the case.    
+
+With Koop I discussed having 1 primary action per screen to simplify this difficult case for users who might be unfamiliar with Structured Vocabularies or any of the technical aspects.  
+Koop had the wisdom to tell me that even though one primary action per screen is great, it doesn't mean that there are no other actions on screen.   
+Which is... the truth.. I focussed on having 1 primary action on a screen and some secondary actions as well where they were needed.  
+Some of the stuff that is there for usability such as design or colors I hid behind a single-click option, to still have a concrete division between the important and the less important bits of the application.  
 
 <details>
 <summary> The week of prototypes! </summary>
@@ -107,6 +121,7 @@ Attempt at making a screen that shows the visualisation and a way to edit triple
 Triples on the left can be edited and a title can be given to the structured vocabulary.
 Currently just for look and feel to get feedback and I think it's a little too much functionality in one screen.  
 Especially with the tab for the 'design' of the visualisation, that's a good idea but weird to have hidden when so much is already being shown.  
+The data here is fake static data and the visualisation is just a random D3 thing I found somewhere I could use for this prototype.
 
 ### Visualisation + visual editor
 
@@ -117,7 +132,7 @@ Probably one of the coolest so far.
 A way to create different SVG circles with text and draw an arrow around.  
 Pretty basic stuff but it will probably really work for small scale structured vocabularies.  
 It's also an interesting way to go about creating one.  
-Definitely one of my favorites so far.
+Will probably not be implemented because of how difficult it would be to create this myself.
 
 ### Triples
 
@@ -128,6 +143,8 @@ I think this is another pretty good concept since it has a bunch of functionalit
 There's a way to see, edit and add different triples.  
 There's a way to order those triples (A-Z or Z-A) as well as search over the whole or in specific objects, predicates or subjects.  
 This doesn't have a back-end yet, but as a proof of concept might be one of the ones I will eventually go with since it seems the easiest to work with to me.  
+Look and feel is heavily inspired by Microsoft Office application like Excel.   
+This is on purpose to give it a bit of a corporate feel and to not confuse users by introducing new patterns or a scary 'new' looking interface.
 
 ### TTL to JSON
 
@@ -160,5 +177,92 @@ Fun picture of me trying to parse a large dataset which completely failed:
 And the proper view once it did work: 
 
 <kbd>![large dataset prototype](https://raw.githubusercontent.com/DanielvandeVelde/meesterproef-1920/master/wiki/large%20dataset.png "large dataset prototype")</kbd>
+
+</details>
+
+## Week 3
+
+In week 3 I focussed on the actual data from the API and how to manipulate this.   
+Of course I already had a small set-up from the prototypes but having the actual dynamic data was a big leap.   
+This also meant I could start working on my actual data-visualisation.
+
+Most of this week was also spend discussing certain parts with the other students in my group, discussing which of my sketches and prototypes we were going to use and if they themselves had any ideas on what we could do.   
+This was a vital time in our process since we finally had a good idea on what the case was, what we could do and how we could do it and actually start work on the project.  
+
+With Vasilis I talked about when something becomes 'too much' and when something you have made is finished.  
+In the design department it felt like adding more functionalities would make everything look cluttered.  
+As well as the feeling that adding anything more than just fulfilling the primary needs of the users would get into a niche and edge-cases.   
+
+I also discussed Progressive Enhancement with Janno, since that was something we all would have liked to see in the application.   
+It turned out that he also thought it was basically impossible to create static pages for every single part of the dataset to make them accessible even without Javascript.   
+
+
+<details>
+<summary>
+Small bits on what I did week 3
+</summary>
+  
+I did some basic styling of what the page would look like, very very basic styling.    
+
+I worked together with Bas to create a treeview.   
+He then worked on the treeview more to make sure there was a some styling added to it and it actually looked decent.   
+Then I continued working on getting the data from the clicked item in the treeview and create a sunburst visualisation with that.   
+
+A lot this week was spend on figuring out Bas' Git Workflow which really worked well once I got used to it.     
+
+</details>
+
+## Week 4
+
+The week of multiple visualisations.  
+
+<details>
+<summary>
+Pretty pictures and small features
+</summary>
+
+### Tree view
+
+### Sunburst
+
+### Packed circle
+
+### Force graph
+
+#### Small features (read: bugs)
+
+I fixed the partitions of the sunburst.   
+Apparently they get their size because of a weight you give the lowest child in the dataset.  
+It will share the weight with its parent (and that ones parent etc.) so these parents themselves need to have empty values or they will only show up halve the size they actually are.   
+This was annoying, but eventually I was able to fix it.   
+
+For the forcegraph I needed to strip the dataset from it's hierarchical view.  
+Since a force graph is only semi-hierarchical and can make connections between many different nodes instead of just a single one each time.  
+This took some time to figure out but eventually I decided to map over the data again and create a new array.  
+Bas helped me with writing this function into a promise since this function was async and didn't always give the proper results the way I wrote it.  
+
+</details>
+
+## Week 5
+
+Week 5 was a week in which I felt like the main features were done and I could focus on some small but very important things.   
+
+<details>
+<summary>
+Small, but important!
+</summary>
+
+After some discussion within the team we decided we needed to have a proper design instead of the ugly looking one I made while just testing and developing.  
+Us being the code focussed developers we are we of course left this until the very end.  
+I moved some stuff around and went for a more Material design looking approach.  
+The buttons are nicely rounded and feel good when clicked.   
+I'm not ashamed I actually read back my notes from Sanne's presentation from the pre-corona days when you met up and saw people in real life.  
+
+I also designed a small modified & add functionality to add and edit items from the dataset.  
+This was a small functionality that we saved for last since Wallscope said they didn't find it that important and would rather see how we would tackle the big visualisations.   
+Eventually we decided it would be worth putting it in, even if it was far from perfect.   
+
+I also added focussed more on adding user-friendly things like a zero-state, loading state and error-states.  
+Especially focussing on the error-states in giving good feedback to the user and telling them what happened, why, and how they could make sure they wouldn't see the error.
 
 </details>

@@ -5,7 +5,7 @@
 Let's start with the end result.  
 This is my product biography with some things I did.  
 I did a lot more I guess, but I'm really not the writing type.  
-There's a more [group focused product biography here](https://github.com/robert-hoekstra/meesterproef-1920/wiki/Product-Biography) and I have a [self reflection over here](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Reflection)
+There's a more [group focused product biography here](https://github.com/aaraar/strvct/wiki/Product-Biography) and I have a [self reflection over here](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Reflection)
 
 ## Week 1
 

@@ -260,7 +260,7 @@ After some discussion within the team we decided we needed to have a proper desi
 Us being the code focussed developers we are we of course left this until the very end.  
 I moved some stuff around and went for a more Material design looking approach.  
 The buttons are nicely rounded and feel good when clicked.   
-I'm not ashamed I actually read back my notes from Sanne's presentation from the pre-corona days when you met up and saw people in real life.  
+I'm not ashamed I actually read back my notes from Sanne's presentation about (micro-)interactions from the pre-corona days when you met up and saw people in real life.  
 
 I also designed a small modified & add functionality to add and edit items from the dataset.  
 This was a small functionality that we saved for last since Wallscope said they didn't find it that important and would rather see how we would tackle the big visualisations.   

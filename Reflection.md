@@ -35,9 +35,7 @@ This meant that for the grading rubric I had to focus on WAFS and couldn't take 
 We didn't have a lot of browser tech solutions since progressive enhancement with a thing like this is almost impossible (See conversation with Janno in my product biography)   
 Robert focussed took most of the browser-technologies rubric.  
 We didn't do anything having to do real-time so using that rubric felt a bit useles as well.   
-Eventually I took up the design as well and spend a lot of time with getting the svg's right but I don't feel it gets close to the feel and importance CSS-to-the-rescue.  
-CTTR is more about actually creating, CSS as a solution and more design/art which didn't really do.  
-I feel like I could be graded on it but implementing some basic design with cool siblingselectors and pseudoselectors doesn't get close to the specificity of the rubric in that course.       
+Eventually I took up the design as well and spend a lot of time with getting the svg's right but I don't
 
 ## Possible grading rubric
 
@@ -78,3 +76,11 @@ Of course there are many other ways I/we could be graded and there's a lot of ot
       User feedback is very important. But more than just :hovers, this ties in with states as well.   
       This took a while in the end to add hover states inside of the SVG that felt natural with the material design look of the whole application.  
       I think this worked out pretty well and it was a cool solution and addition to the whole thing.  
+
+## CSS To The Rescue
+
+- [x] Student understands the broader scope of CSS
+      I do, I love working with CSS and even learning a bit of SASS while we were making this, but even though it's sufficient I'm not sure if it's done well enough to be graded on.
+
+- [x] The student understands the progressive enhancement parts of CSS
+      Our CSS is pure progressive enhancement and just increases the readability and viewing pleasure of the user by creating a pleasant environment to put the SVG's in and then creating interactivity with hover and click states by using checkboxes and the like.

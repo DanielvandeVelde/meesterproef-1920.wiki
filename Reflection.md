@@ -13,7 +13,7 @@ I did some more stuff with SVG to create hover and focus states using Javascript
 The coolest part was working in a team with an actual Git workflow.  
 I was scared to do anything at first since it was my first time working in a repo that wasn't just for me.  
 Creating branches, checkout and all that was completely new to me and was very interesting to learn.  
-In the end I think we did well, I would've loved to completely finish everything and having the time to polish some functions that I think are a bit.. inefficient.  
+In the end I think I and we did well, I would've loved to completely finish everything and having the time to polish some functions that I think are a bit.. inefficient.  
 
 ## Group
 

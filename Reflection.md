@@ -77,10 +77,19 @@ Of course there are many other ways I/we could be graded and there's a lot of ot
       This took a while in the end to add hover states inside of the SVG that felt natural with the material design look of the whole application.  
       I think this worked out pretty well and it was a cool solution and addition to the whole thing.  
 
-## CSS To The Rescue
+### CSS To The Rescue
 
 - [x] Student understands the broader scope of CSS
       I do, I love working with CSS and even learning a bit of SASS while we were making this, but even though it's sufficient I'm not sure if it's done well enough to be graded on.
 
 - [x] The student understands the progressive enhancement parts of CSS
       Our CSS is pure progressive enhancement and just increases the readability and viewing pleasure of the user by creating a pleasant environment to put the SVG's in and then creating interactivity with hover and click states by using checkboxes and the like.
+
+## Improvements
+
+After finishing a project I immediately feel like there are a lot of things I could've done differently.   
+It was probably better to just create a persona and a userscenario, even thought I felt like I had a clear picture of who the user was since it was b2b.  
+I also feel like I could've experimented more with the design in the end phases instead of only doing design iterations during the concepting stage.  
+Technically I've learned a lot about git, Pug and Sass so I'm happy with that but will need to do a deep dive.  
+I think it would've been smart to use a CSS strategy like BEM.  
+I'm proud of what the interaction looks like and I feel like it's a lot more personal because of it, although the stuff we added in the last week like the add and edit as well as the a11y options definitely need an overhaul.  

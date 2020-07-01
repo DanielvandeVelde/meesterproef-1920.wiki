@@ -248,7 +248,36 @@ This was annoying, but eventually I was able to fix it.
 For the forcegraph I needed to strip the dataset from it's hierarchical view.  
 Since a force graph is only semi-hierarchical and can make connections between many different nodes instead of just a single one each time.  
 This took some time to figure out but eventually I decided to map over the data again and create a new array.  
-Bas helped me with writing this function into a promise since this function was async and didn't always give the proper results the way I wrote it.  
+Bas helped me with writing this function into a promise since this function was async and didn't always give the proper results the way I wrote it:
+
+```js
+
+function flatten(node) {
+    return new Promise((resolve, reject) => {
+      let flatArray = [];
+      flatArray.push({ //Pushing the node into the array
+        name: data.name,
+        id: data.id,
+        parent: data.parent,
+        group: 0
+      });
+      recursiveFlatten(node);
+      function recursiveFlatten(node) {
+        node.children.map(item => {
+          if (item.children) {
+            recursiveFlatten(item); //Run the function again but on the children of the node
+            delete item["children"]; //Delete the children to keep the dataset small(er)
+            flatArray.push(item); //Push the children into the array
+          } else {
+            flatArray.push(item); //If there are no children, just push them in the array and resolve
+            resolve(flatArray);
+          }
+        });
+      }
+    });
+  }
+```
+  
 
 </details>
 

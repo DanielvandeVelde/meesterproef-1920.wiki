@@ -33,8 +33,11 @@ This meant that after I created some of the sketches and prototypes I would cont
 Bas took the responsibility of setting up the server-side of things.  
 This meant that for the grading rubric I had to focus on WAFS and couldn't take any of the PWA since that was Bas' territory.  
 We didn't have a lot of browser tech solutions since progressive enhancement with a thing like this is almost impossible (See conversation with Janno in my product biography)   
-Robert focussed on a11y and such, and we didn't do anything having to do real-time.   
-Eventually I took up the design as well and spend a lot of time with getting the svg's right.     
+Robert focussed took most of the browser-technologies rubric.  
+We didn't do anything having to do real-time so using that rubric felt a bit useles as well.   
+Eventually I took up the design as well and spend a lot of time with getting the svg's right but I don't feel it gets close to the feel and importance CSS-to-the-rescue.  
+CTTR is more about actually creating, CSS as a solution and more design/art which didn't really do.  
+I feel like I could be graded on it but implementing some basic design with cool siblingselectors and pseudoselectors doesn't get close to the specificity of the rubric in that course.       
 
 ## Possible grading rubric
 

@@ -1,10 +1,7 @@
 # Product biography
 
-<kbd>![End result](https://i.imgur.com/UpQK1Qu.png "End result")</kbd>
-
-Let's start with the end result.  
 This is my product biography with some things I did.  
-I did a lot more I guess, but I'm really not the writing type.  
+A lot more happened, but I can't write down everything that happened in a 5 week period or this would be huge.  
 There's a more [group focused product biography here](https://github.com/aaraar/strvct/wiki/Product-Biography) and I have a [self reflection over here](https://github.com/DanielvandeVelde/meesterproef-1920/wiki/Reflection)
 
 ## Week 1
@@ -232,7 +229,16 @@ Visualisations and small features
 
 Worked on expanding the sunburst this week and creating it so it would work with the data from the treeview as well as normally.    
 I created a packed circle as well, which was probably one of the easier ones to create since the data can stay hierarchical just like the sunburst.         
-Next to that I created a force graph which was the most annoying since it involved a lot of data manipulation.   
+Next to that I created a force graph which was the most annoying since it involved a lot of data manipulation. 
+
+Note: pictures are newer than this week so there's a bunch of functionalities in them that really haven't yet happened.    
+Woah, time travel.   
+
+<kbd>![Sunburst](https://i.imgur.com/RuXjt2g.jpg "Sunburst")</kbd>
+
+<kbd>![Packed circle](https://i.imgur.com/6tmuP3J.jpg "Packed circle")</kbd>
+
+<kbd>![Force graph](https://i.imgur.com/C00BC3r.jpg "Force graph")</kbd>
 
 I also created a switch that would change the visualisation into the desired one.  
 To do this I added a data-attribute to the element with the visualisation class.  
@@ -306,7 +312,11 @@ I also designed a small modified & add functionality to add and edit items from 
 This was a small functionality that we saved for last since Wallscope said they didn't find it that important and would rather see how we would tackle the big visualisations.   
 Eventually we decided it would be worth putting it in, even if it was far from perfect.   
 
+<kbd>![Edit](https://i.imgur.com/mjEOu0T.jpg "Edit")</kbd>
+
 I also added focussed more on adding user-friendly things like a zero-state, loading state and error-states.  
 Especially focussing on the error-states in giving good feedback to the user and telling them what happened, why, and how they could make sure they wouldn't see the error.
+
+<kbd>![Zero state](https://i.imgur.com/Tl0oINn.jpg "Zero state")</kbd>
 
 </details>

@@ -5,6 +5,16 @@ The work that I/we created and the process.
 
 ## Self reflection
 
+I learned quite a lot these past few weeks.  
+From who Wallscope are and what they do with Structured Vocabularies and their big data.  
+To actually understanding what a Structured Vocabulary actually is.  
+I also learned some Pug and did a deep dive into D3, while manipulating the API data all over the place.  
+I did some more stuff with SVG to create hover and focus states using Javascript.  
+The coolest part was working in a team with an actual Git workflow.  
+I was scared to do anything at first since it was my first time working in a repo that wasn't just for me.  
+Creating branches, checkout and all that was completely new to me and was very interesting to learn.  
+In the end I think we did well, I would've loved to completely finish everything and having the time to polish some functions that I think are a bit.. inefficient.  
+
 ## Group
 
 The teamwork went rough at first but as soon as we got things going we were doing well.   
@@ -12,7 +22,9 @@ At first we had to do a lot of research to really understand what we were suppos
 This research part went really well but just took a long time to really understand.  
 The sketching and prototyping went okay, but I realised the rest of the team was still in the earlier phases.  
 This meant we really needed to set up some rules and make sure we could move forward with the project.  
-I moved on to creating a client-side version of the application with 
+I moved on to creating a client-side version of the application just to make sure the basis of the application stayed solid while we worked everything out.   
+Eventually we had a sick workflow that was very cool (but scary) to use and reviewing pull requests and all the other group work felt very natural at the end.  
+Definitely something that was new to me and cool to learn how to use, because Git can be a bit scary sometimes.   
 
 ## Grading
 
@@ -56,7 +68,7 @@ Of course there are many other ways I/we could be graded and there's a lot of ot
 - [x] **Routing & states**    
       Routing can be very basic, states can be very tricky. It's important for the user feedback and perhaps the routes can play a role in the story of the application.  
       Eventually we added proper routes and in the last week I added several more explanatory error states as well.    
-     Loading states was in there since almos tthe start.   
+     Loading states was in there since almost the start.   
      Zero states (as well as explanatory error states) are in there as well and they feel natural, not like you need to read a book or a tutorial to get through the application.   
 
 - [x] **Interface gives the user feedback**     

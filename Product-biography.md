@@ -234,11 +234,11 @@ Next to that I created a force graph which was the most annoying since it involv
 Note: pictures are newer than this week so there's a bunch of functionalities in them that really haven't yet happened.    
 Woah, time travel.   
 
-<kbd>![Sunburst](https://i.imgur.com/RuXjt2g.jpg "Sunburst")</kbd>
-
-<kbd>![Packed circle](https://i.imgur.com/6tmuP3J.jpg "Packed circle")</kbd>
-
-<kbd>![Force graph](https://i.imgur.com/C00BC3r.jpg "Force graph")</kbd>
+<kbd>![Sunburst](https://i.imgur.com/RuXjt2g.jpg "Sunburst")</kbd>  
+ 
+<kbd>![Packed circle](https://i.imgur.com/6tmuP3J.jpg "Packed circle")</kbd>  
+ 
+<kbd>![Force graph](https://i.imgur.com/C00BC3r.jpg "Force graph")</kbd>  
 
 I also created a switch that would change the visualisation into the desired one.  
 To do this I added a data-attribute to the element with the visualisation class.  

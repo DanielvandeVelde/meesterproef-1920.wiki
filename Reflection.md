@@ -1,1 +1,65 @@
-x
+# Reflection
+
+This is a bit about how everything went.  
+The work that I/we created and the process.   
+
+## Self reflection
+
+## Group
+
+The teamwork went rough at first but as soon as we got things going we were doing well.   
+At first we had to do a lot of research to really understand what we were supposed to make, what the data meant we were working with and basically get an understanding of the case.   
+This research part went really well but just took a long time to really understand.  
+The sketching and prototyping went okay, but I realised the rest of the team was still in the earlier phases.  
+This meant we really needed to set up some rules and make sure we could move forward with the project.  
+I moved on to creating a client-side version of the application with 
+
+## Grading
+
+During the project we tried to split up the tasks as well as we could.   
+This meant that after I created some of the sketches and prototypes I would continue creating the application mostly client-sided.   
+Bas took the responsibility of setting up the server-side of things.  
+This meant that for the grading rubric I had to focus on WAFS and couldn't take any of the PWA since that was Bas' territory.  
+We didn't have a lot of browser tech solutions since progressive enhancement with a thing like this is almost impossible (See conversation with Janno in my product biography)   
+Robert focussed on a11y and such, and we didn't do anything having to do real-time.   
+Eventually I took up the design as well and spend a lot of time with getting the svg's right.     
+
+## Possible grading rubric
+
+Since I've been working a lot on starting up the project itself, manipulating data and zooming on on that data by giving a detailed view I thought the rubric from WAFS would be one of the ways I could be graded for this case.   
+Of course there are many other ways I/we could be graded and there's a lot of other things that are great in the application that don't really fit in any of the rubrics    
+
+### Web App From Scratch
+
+- [x] **Clean looking code with the correct syntax**    
+     I never realised how hard it was to code in a team.  
+     The code-styles were very different and we had to set up certain rules on how we would format our code to make sure everything was the same all around the board.  
+     I think we ran into some problems but found the right solutions and we have some decent and clean-looking code now, although I'm sure if I go through it again I can find some mistakes :-)   
+
+- [x] **Correctly scoped code divided in modules**   
+      I moved the code into modules which Bas expanded upon even more since it was easier for the performance of the server.   
+     We have everything correctly scoped and I think I put functions into functions even more than I usually do, not quite sure why but it felt a lot cleaner especially with something that was growing bigger every single week that we added something.  
+
+- [x] **Async API request**   
+     A little obvious to have API request, but it is what we need.  
+     I added API request to post/get the data that we needed.  
+     Bas expanded onto this by also asking Wallscope for different routes and eventually added more API requests such as a check if the dataset got modified and in the last week we added a route to add and edit new items to the dataset in the API database.  
+
+- [x] **Manipulating data using map, filter and/or reduce**   
+     There's tons of data manipulations going on.   
+     Not only does the data get sanitized into something we can use more easily but it also gets transformed for every single visualisation like the treeview, sunburst and forcegraph. 
+
+- [x] **Rendering JSON to HTML (D3/Pug)**    
+     Using Pug as a templating engine and then using D3 to add the visualisations.   
+     Pug was cool to learn and use, I have a better understanding of d3 and svg's but I feel like there's infinite things to learn about it.  
+
+- [x] **Routing & states**    
+      Routing can be very basic, states can be very tricky. It's important for the user feedback and perhaps the routes can play a role in the story of the application.  
+      Eventually we added proper routes and in the last week I added several more explanatory error states as well.    
+     Loading states was in there since almos tthe start.   
+     Zero states (as well as explanatory error states) are in there as well and they feel natural, not like you need to read a book or a tutorial to get through the application.   
+
+- [x] **Interface gives the user feedback**     
+      User feedback is very important. But more than just :hovers, this ties in with states as well.   
+      This took a while in the end to add hover states inside of the SVG that felt natural with the material design look of the whole application.  
+      I think this worked out pretty well and it was a cool solution and addition to the whole thing.  
